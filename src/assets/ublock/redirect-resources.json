@@ -1,0 +1,358 @@
+{
+  "1x1-transparent.gif": {
+    "file": "1x1.gif",
+    "mime": "image/gif"
+  },
+  "1x1.gif": {
+    "file": "1x1.gif",
+    "mime": "image/gif"
+  },
+  "2x2-transparent.png": {
+    "file": "2x2.png",
+    "mime": "image/png"
+  },
+  "2x2.png": {
+    "file": "2x2.png",
+    "mime": "image/png"
+  },
+  "32x32-transparent.png": {
+    "file": "32x32.png",
+    "mime": "image/png"
+  },
+  "32x32.png": {
+    "file": "32x32.png",
+    "mime": "image/png"
+  },
+  "3x2-transparent.png": {
+    "file": "3x2.png",
+    "mime": "image/png"
+  },
+  "3x2.png": {
+    "file": "3x2.png",
+    "mime": "image/png"
+  },
+  "abp-resource:blank-js": {
+    "file": "noop.js",
+    "mime": "application/javascript"
+  },
+  "abp-resource:blank-mp3": {
+    "file": "noop-0.1s.mp3",
+    "mime": "audio/mpeg"
+  },
+  "abp-resource:blank-mp4": {
+    "file": "noop-1s.mp4",
+    "mime": "video/mp4"
+  },
+  "adthrive_abd.js": {
+    "file": "adthrive_abd.js",
+    "mime": "application/javascript"
+  },
+  "amazon-adsystem.com/aax2/amzn_ads.js": {
+    "file": "amazon_ads.js",
+    "mime": "application/javascript"
+  },
+  "amazon_ads.js": {
+    "file": "amazon_ads.js",
+    "mime": "application/javascript"
+  },
+  "amazon_apstag.js": {
+    "file": "amazon_apstag.js",
+    "mime": "application/javascript"
+  },
+  "ampproject.org/v0.js": {
+    "file": "ampproject_v0.js",
+    "mime": "application/javascript"
+  },
+  "ampproject_v0.js": {
+    "file": "ampproject_v0.js",
+    "mime": "application/javascript"
+  },
+  "chartbeat.js": {
+    "file": "chartbeat.js",
+    "mime": "application/javascript"
+  },
+  "click2load.html": {
+    "file": "click2load.html",
+    "mime": "text/html"
+  },
+  "doubleclick.net/instream/ad_status.js": {
+    "file": "doubleclick_instream_ad_status.js",
+    "mime": "application/javascript"
+  },
+  "doubleclick_instream_ad_status.js": {
+    "file": "doubleclick_instream_ad_status.js",
+    "mime": "application/javascript"
+  },
+  "empty": {
+    "file": "empty",
+    "mime": "text/plain"
+  },
+  "fingerprint2.js": {
+    "file": "fingerprint2.js",
+    "mime": "application/javascript"
+  },
+  "fingerprint3.js": {
+    "file": "fingerprint3.js",
+    "mime": "application/javascript"
+  },
+  "freestar_pubfig.js": {
+    "file": "freestar_pubfig.js",
+    "mime": "application/javascript"
+  },
+  "fuckadblock.js-3.2.0": {
+    "file": "nofab.js",
+    "mime": "application/javascript"
+  },
+  "google-analytics.com/analytics.js": {
+    "file": "google-analytics_analytics.js",
+    "mime": "application/javascript"
+  },
+  "google-analytics.com/cx/api.js": {
+    "file": "google-analytics_cx_api.js",
+    "mime": "application/javascript"
+  },
+  "google-analytics.com/ga.js": {
+    "file": "google-analytics_ga.js",
+    "mime": "application/javascript"
+  },
+  "google-analytics.com/inpage_linkid.js": {
+    "file": "google-analytics_inpage_linkid.js",
+    "mime": "application/javascript"
+  },
+  "google-analytics_analytics.js": {
+    "file": "google-analytics_analytics.js",
+    "mime": "application/javascript"
+  },
+  "google-analytics_cx_api.js": {
+    "file": "google-analytics_cx_api.js",
+    "mime": "application/javascript"
+  },
+  "google-analytics_ga.js": {
+    "file": "google-analytics_ga.js",
+    "mime": "application/javascript"
+  },
+  "google-analytics_inpage_linkid.js": {
+    "file": "google-analytics_inpage_linkid.js",
+    "mime": "application/javascript"
+  },
+  "google-ima-dai.js": {
+    "file": "google-ima-dai.js",
+    "mime": "application/javascript"
+  },
+  "google-ima.js": {
+    "file": "google-ima.js",
+    "mime": "application/javascript"
+  },
+  "google-ima3": {
+    "file": "google-ima.js",
+    "mime": "application/javascript"
+  },
+  "google-ima3-dai": {
+    "file": "google-ima-dai.js",
+    "mime": "application/javascript"
+  },
+  "googlesyndication-adsbygoogle": {
+    "file": "googlesyndication_adsbygoogle.js",
+    "mime": "application/javascript"
+  },
+  "googlesyndication.com/adsbygoogle.js": {
+    "file": "googlesyndication_adsbygoogle.js",
+    "mime": "application/javascript"
+  },
+  "googlesyndication_adsbygoogle.js": {
+    "file": "googlesyndication_adsbygoogle.js",
+    "mime": "application/javascript"
+  },
+  "googletagmanager.com/gtm.js": {
+    "file": "google-analytics_analytics.js",
+    "mime": "application/javascript"
+  },
+  "googletagmanager_gtm.js": {
+    "file": "google-analytics_analytics.js",
+    "mime": "application/javascript"
+  },
+  "googletagservices-gpt": {
+    "file": "googletagservices_gpt.js",
+    "mime": "application/javascript"
+  },
+  "googletagservices.com/gpt.js": {
+    "file": "googletagservices_gpt.js",
+    "mime": "application/javascript"
+  },
+  "googletagservices_gpt.js": {
+    "file": "googletagservices_gpt.js",
+    "mime": "application/javascript"
+  },
+  "hd-main.js": {
+    "file": "hd-main.js",
+    "mime": "application/javascript"
+  },
+  "nitropay_ads.js": {
+    "file": "nitropay_ads.js",
+    "mime": "application/javascript"
+  },
+  "nobab2.js": {
+    "file": "nobab2.js",
+    "mime": "application/javascript"
+  },
+  "noeval-silent.js": {
+    "file": "noeval-silent.js",
+    "mime": "application/javascript"
+  },
+  "noeval.js": {
+    "file": "noeval.js",
+    "mime": "application/javascript"
+  },
+  "nofab.js": {
+    "file": "nofab.js",
+    "mime": "application/javascript"
+  },
+  "noop-0.1s.mp3": {
+    "file": "noop-0.1s.mp3",
+    "mime": "audio/mpeg"
+  },
+  "noop-0.5s.mp3": {
+    "file": "noop-0.5s.mp3",
+    "mime": "audio/mpeg"
+  },
+  "noop-1s.mp4": {
+    "file": "noop-1s.mp4",
+    "mime": "video/mp4"
+  },
+  "noop-vast2.xml": {
+    "file": "noop-vast2.xml",
+    "mime": "application/xml"
+  },
+  "noop-vast3.xml": {
+    "file": "noop-vast3.xml",
+    "mime": "application/xml"
+  },
+  "noop-vast4.xml": {
+    "file": "noop-vast4.xml",
+    "mime": "application/xml"
+  },
+  "noop-vmap1.0.xml": {
+    "file": "noop-vmap1.xml",
+    "mime": "application/xml"
+  },
+  "noop-vmap1.xml": {
+    "file": "noop-vmap1.xml",
+    "mime": "application/xml"
+  },
+  "noop.css": {
+    "file": "noop.css",
+    "mime": "text/css"
+  },
+  "noop.html": {
+    "file": "noop.html",
+    "mime": "text/html"
+  },
+  "noop.js": {
+    "file": "noop.js",
+    "mime": "application/javascript"
+  },
+  "noop.json": {
+    "file": "noop.json",
+    "mime": "application/json"
+  },
+  "noop.txt": {
+    "file": "noop.txt",
+    "mime": "text/plain"
+  },
+  "noopframe": {
+    "file": "noop.html",
+    "mime": "text/html"
+  },
+  "noopjs": {
+    "file": "noop.js",
+    "mime": "application/javascript"
+  },
+  "noopjson": {
+    "file": "noop.json",
+    "mime": "application/json"
+  },
+  "noopmp3-0.1s": {
+    "file": "noop-0.1s.mp3",
+    "mime": "audio/mpeg"
+  },
+  "noopmp4-1s": {
+    "file": "noop-1s.mp4",
+    "mime": "video/mp4"
+  },
+  "nooptext": {
+    "file": "noop.txt",
+    "mime": "text/plain"
+  },
+  "noopvast-2.0": {
+    "file": "noop-vast2.xml",
+    "mime": "application/xml"
+  },
+  "noopvast-3.0": {
+    "file": "noop-vast3.xml",
+    "mime": "application/xml"
+  },
+  "noopvast-4.0": {
+    "file": "noop-vast4.xml",
+    "mime": "application/xml"
+  },
+  "noopvmap-1.0": {
+    "file": "noop-vmap1.xml",
+    "mime": "application/xml"
+  },
+  "optimizely.js": {
+    "file": "optimizely.js",
+    "mime": "application/javascript"
+  },
+  "outbrain-widget.js": {
+    "file": "outbrain-widget.js",
+    "mime": "application/javascript"
+  },
+  "piano-analytics.js": {
+    "file": "piano-analytics.js",
+    "mime": "application/javascript"
+  },
+  "popads-dummy.js": {
+    "file": "popads-dummy.js",
+    "mime": "application/javascript"
+  },
+  "popads.js": {
+    "file": "popads.js",
+    "mime": "application/javascript"
+  },
+  "popads.net.js": {
+    "file": "popads.js",
+    "mime": "application/javascript"
+  },
+  "prebid-ads.js": {
+    "file": "prebid-ads.js",
+    "mime": "application/javascript"
+  },
+  "prevent-popads-net.js": {
+    "file": "popads.js",
+    "mime": "application/javascript"
+  },
+  "scorecardresearch.com/beacon.js": {
+    "file": "scorecardresearch_beacon.js",
+    "mime": "application/javascript"
+  },
+  "scorecardresearch_beacon.js": {
+    "file": "scorecardresearch_beacon.js",
+    "mime": "application/javascript"
+  },
+  "sensors-analytics.js": {
+    "file": "sensors-analytics.js",
+    "mime": "application/javascript"
+  },
+  "silent-noeval.js": {
+    "file": "noeval-silent.js",
+    "mime": "application/javascript"
+  },
+  "static.chartbeat.com/chartbeat.js": {
+    "file": "chartbeat.js",
+    "mime": "application/javascript"
+  },
+  "widgets.outbrain.com/outbrain.js": {
+    "file": "outbrain-widget.js",
+    "mime": "application/javascript"
+  }
+}
